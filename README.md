@@ -8,7 +8,7 @@ This repository is dedicated to the exploration and analysis of datasets using P
 
 [Airbnb Listing EDA](https://github.com/elsayedelmandoh/Airbnb-Listing-EDA)
 
-[Dashboard](https://github.com/elsayedelmandoh/dashboard_ElectroPI)
+[Dashboard](https://github.com/elsayedelmandoh/dashboard-electropi)
 
 ## Contributing
 
